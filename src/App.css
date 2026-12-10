@@ -336,37 +336,20 @@
 
 /* Screenshots sit in a small browser window that rises from the bottom of the cover. */
 .project-cover.shot {
-  padding: 30px 24px 0;
+  padding: 0;
+  aspect-ratio: 16 / 10;
 }
 
-.window {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  overflow: hidden;
-  border-radius: 10px 10px 0 0;
-  background: #1e293b;
-  box-shadow: 0 -6px 30px rgba(0, 0, 0, 0.35);
-  transition: transform 0.4s ease;
-}
-
-.project:hover .window {
-  transform: translateY(-6px);
-}
-
-.window .terminal-dots {
-  position: static;
-  flex: none;
-  padding: 7px 10px;
-}
-
-.window img {
+.cover-img {
   display: block;
-  flex: 1;
-  min-height: 0;
   width: 100%;
+  height: 100%;
   object-fit: cover;
-  object-position: top left;
+  transition: transform 0.5s ease;
+}
+
+.project:hover .cover-img {
+  transform: scale(1.04);
 }
 
 /* The cover opens the demo; this label appears on hover and keyboard focus so it reads as a link. */
@@ -867,14 +850,14 @@
   .card,
   .btn,
   .stats li,
-  .window {
+  .cover-img {
     transition: none;
   }
 
   .project:hover,
   .stats li:hover,
   .btn:hover,
-  .project:hover .window {
+  .project:hover .cover-img {
     transform: none;
   }
 }

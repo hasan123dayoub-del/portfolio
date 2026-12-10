@@ -145,7 +145,6 @@ export const projects: Project[] = [
     ],
     repo: 'https://github.com/hasan123dayoub-del/TakeMeHigh',
     image: 'projects/takemehigh-dashboard.jpg',
-    imageCaption: 'Admin dashboard (Arabic UI)',
     live: 'https://takemehigh-hasan.vercel.app',
     liveLabel: 'Public site',
     links: [{ label: 'Dashboard login', url: 'https://takemehigh-hasan.vercel.app/login' }],
@@ -164,7 +163,6 @@ export const projects: Project[] = [
     ],
     repo: 'https://github.com/hasan123dayoub-del/bus-booking-system',
     image: 'projects/rihlati-dashboard.jpg',
-    imageCaption: 'Admin dashboard (Arabic UI)',
     live: 'https://rihlati-hasan.vercel.app',
     liveLabel: 'Customer app',
     links: [{ label: 'Dashboard', url: 'https://rihlati-dashboard-hasan.vercel.app' }],
@@ -228,7 +226,6 @@ export const projects: Project[] = [
     summary:
       'Built the whole backend: orders, suppliers and an in-app wallet. Row locking keeps payments safe: 20 parallel requests on one order charge it exactly once.',
     image: 'projects/lazyroom-app.jpg',
-    imageCaption: 'Mobile app by a teammate (Flutter)',
     points: [
       'Built the entire backend on my own: customers, suppliers and admins, an order state machine, and wallet payments kept safe under concurrency with database transactions and row locking (pessimistic locking); measured with 20 parallel requests on one order (charged once) and 50 parallel requests across orders (never overdrawn).',
     ],

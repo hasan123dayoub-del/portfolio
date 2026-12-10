@@ -355,22 +355,17 @@ function App() {
                     rel="noreferrer"
                   >
                     <span className="cover-cta">{p.live ? 'Open live demo ↗' : 'View on GitHub →'}</span>
-                    <span className="window">
-                      <span className="terminal-dots">
-                        <i />
-                        <i />
-                        <i />
-                      </span>
-                      <img
-                        src={`${import.meta.env.BASE_URL}${p.image}`}
-                        srcSet={coverSrcSet(p.image)}
-                        sizes="(max-width: 720px) 100vw, 330px"
-                        alt={`${p.name} screenshot`}
-                        width="1280"
-                        height="800"
-                        loading="lazy"
-                      />
-                    </span>
+                    {/* Covers are finished designs (brand, screens, key metric), so they fill the card edge to edge. */}
+                    <img
+                      className="cover-img"
+                      src={`${import.meta.env.BASE_URL}${p.image}`}
+                      srcSet={coverSrcSet(p.image)}
+                      sizes="(max-width: 720px) 100vw, 360px"
+                      alt={`${p.name}: screens of the live project`}
+                      width="1280"
+                      height="800"
+                      loading="lazy"
+                    />
                     {p.imageCaption && <span className="cover-caption">{p.imageCaption}</span>}
                     {p.liveNote && (
                       <span className="cover-note" title={p.liveNote}>
